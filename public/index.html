@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page JWT</title>
+    <link rel="shortcut icon" href="./assets/icons/favicons/favicon16x16.png" type="image/x-icon" sizes="16x16">
+    <link rel="shortcut icon" href="./assets/icons/favicons/favicon32x32.png" type="image/x-icon" sizes="32x32">
+
+    <link rel="stylesheet" href="./styles.css">
+
+    <script src="./app.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Pagina Login Con Json Web Token</h1>
+    </header>
+    <main>
+        <div class="box">
+            <form action="" id="login-form">
+                <header>
+                    <h2>Iniciar Sesion</h2>
+                </header>
+                <div class="box-input">
+                    <input type="text" placeholder="Nombre de usuario" id="username" required>
+                </div>
+                <div class="box-input">
+                    <input type="password" placeholder="Contraseña" id="password" required>
+                </div>
+                <p class="validation-text" id="message"></p>
+                <div class="box-btn">
+                    <button type="submit" class="btn-send-form">Acceder</button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

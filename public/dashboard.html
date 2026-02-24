@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="shortcut icon" href="./assets/icons/favicons/favicon16x16.png" type="image/x-icon" sizes="16x16">
+    <link rel="shortcut icon" href="./assets/icons/favicons/favicon32x32.png" type="image/x-icon" sizes="32x32">
+
+    <link rel="stylesheet" href="./styles.css">
+
+    <script src="./app.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Dashboard</h1>
+    </header>
+    <main>
+        <div class="box">
+            <div class="dashboard">
+                <header>
+                    <h2>Dashboard</h2>
+                </header>
+                <btn-boxes>
+                    <button class="btn-dashboard" id="getData">Obtener Datos Protegidos</button>
+                    <button class="btn-dashboard" id="logout">Cerrar Sesión</button>
+                </btn-boxes>
+                <div id="result" class="protected-information hidden">
+                    <p><span id="msg"></span></p>
+                    <p>ID: <span id="user-id"></span></p>
+                    <p>USUARIO: <span id="user"></span></p>
+                    <p>CONTRASEÑA: <span id="user-password"></span></p>
+                    <p>IAT: <span id="user-iat"></span></p>
+                    <p>EXP: <span id="user-exp"></span></p>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

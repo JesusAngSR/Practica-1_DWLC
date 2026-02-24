@@ -1,0 +1,33 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de entorno específicos
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Coverage (tests)
+coverage/
+
+# Archivos temporales
+.tmp/
+.cache/
+
+# Editor / IDE
+.vscode/
+.idea/
